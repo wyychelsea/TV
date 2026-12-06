@@ -149,23 +149,3 @@ http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://live.fanmingming.com/tv/香港卫视.png" group-title="卫视频道",香港卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?
-#EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" tvg-logo="https://live.fanmingming.com/tv/江苏城市.png" group-title="省内频道",江苏城市
-http://112.86.202.37:8112/JSBC_iptv/C10000224@JSBC
-#EXTINF:-1 tvg-id="江苏综艺" tvg-name="江苏综艺" tvg-logo="https://live.fanmingming.com/tv/江苏综艺.png" group-title="省内频道",江苏综艺
-http://112.86.202.37:8112/JSBC_iptv/C10000225@JSBC
-#EXTINF:-1 tvg-id="江苏体育休闲" tvg-name="江苏体育休闲" tvg-logo="https://live.fanmingming.com/tv/江苏体育休闲.png" group-title="省内频道",江苏体育休闲
-http://112.86.202.37:8112/JSBC_iptv/C10000226@JSBC
-#EXTINF:-1 tvg-id="江苏影视" tvg-name="江苏影视" tvg-logo="https://live.fanmingming.com/tv/江苏影视.png" group-title="省内频道",江苏影视
-http://112.86.202.37:8112/JSBC_iptv/C10000227@JSBC
-#EXTINF:-1 tvg-id="江苏公共新闻" tvg-name="江苏公共新闻" tvg-logo="https://live.fanmingming.com/tv/江苏公共新闻.png" group-title="省内频道",江苏公共新闻
-http://112.86.202.37:8112/JSBC_iptv/C10000229@JSBC
-#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" tvg-logo="https://live.fanmingming.com/tv/江苏教育.png" group-title="省内频道",江苏教育
-http://112.86.202.37:8112/JSBC_iptv/C10000231@JSBC
-#EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://live.fanmingming.com/tv/江苏国际.png" group-title="省内频道",江苏国际
-http://112.86.202.37:8112/JSBC_iptv/C10000470@JSBC
-#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://live.fanmingming.com/tv/优漫卡通.png" group-title="卡通频道",优漫卡通
-http://112.86.202.37:8112/JSBC_iptv/C10000228@JSBC
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.com/tv/卡酷少儿.png" group-title="卡通频道",卡酷少儿
-http://112.86.202.37:8112/JSBC_iptv/C10000426@JSBC
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="卡通频道",金鹰卡通
-http://112.86.202.37:8112/JSBC_iptv/C10000216@JSBC
